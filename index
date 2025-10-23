@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browser History System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🌍 Browser History System</h1>
+    <div class="browser-card">
+      <input type="text" id="urlInput" placeholder="Enter a URL..." />
+      <button id="visitBtn">Visit</button>
+      <div class="controls">
+        <button id="backBtn">⬅️ Back</button>
+        <button id="forwardBtn">➡️ Forward</button>
+      </div>
+      <div class="display">
+        <h2>Current Page:</h2>
+        <p id="currentUrl">No URL visited yet</p>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
